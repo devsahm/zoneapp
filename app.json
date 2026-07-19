@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "904d4b37-a3d8-485a-9b05-4d749876c9db"
+      }
+    },
+    "owner": "devsahms-team"
   }
 }
